@@ -1,6 +1,7 @@
-@layer reset, variables, base, layout, components, utils;
+@layer reset, fonts, variables, base, layout, components, utils;
 
 @import url('reset.css') layer(reset);
+@import url('fonts.css') layer(fonts);
 @import url('variables.css') layer(variables);
 @import url('base.css') layer(base);
 @import url('layout.css') layer(layout);
