@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face {
+  font-family: 'NetflixSans';
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src:
+    local('NetflixSans-Bold'),
+    url('../assets/fonts/NetflixSans-Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'NetflixSans';
+  font-style: medium;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src:
+    local('NetflixSans-Medium'),
+    url('../assets/fonts/NetflixSans-Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'NetflixSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local('NetflixSans-Regular'),
+    url('../assets/fonts/NetflixSans-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'NetflixSans';
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  src:
+    local('NetflixSans-Light'),
+    url('../assets/fonts/NetflixSans-Light.woff2') format('woff2');
+}
