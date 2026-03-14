@@ -1,0 +1,49 @@
+*,
+::after,
+::before,
+::backdrop {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+:where(html) {
+  scroll-behavior: smooth;
+}
+
+:where(body) {
+  min-height: 100dvh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:where(h1, h2, h3, h4) {
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+:where(p) {
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+:where(ul, ol) {
+  list-style: none;
+}
+
+:where(img, picture, video, canvas, svg) {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:where(input, button, textarea, select) {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+:where(a) {
+  text-decoration: none;
+  color: inherit;
+}
