@@ -1,0 +1,20 @@
+.container {
+  max-width: var(--full);
+  margin: 0 auto;
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: var(--2xl);
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+}
+
+.cta-promo__actions {
+  margin-top: var(--space-4);
+}
