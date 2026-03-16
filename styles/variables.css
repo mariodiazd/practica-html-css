@@ -1,15 +1,15 @@
 :root {
   /* Colores primarios y secundarios */
+  --color-primary: #e50914;
+  --color-primary-100: #eb3942;
+  --color-primary-200: #c11119;
+  --color-primary-300: #f50723;
   --color-primary-black: #000000;
-  --color-primary-red: #e50941;
   --color-primary-white: #ffffff;
-  --color-secondary-red-100: #eb3942;
-  --color-secondary-red-200: #c11119;
-  --color-secondary-red-300: #f50723;
-  --color-secondary-blue-100: #0071eb;
-  --color-secondary-bue-200: #448ef4;
-  --color-secondary-blue-300: #54b9c5;
-  --color-secondary-green: #46d369;
+  --color-secondary-100: #0071eb;
+  --color-secondary-200: #448ef4;
+  --color-secondary-300: #54b9c5;
+  --color-success: #46d369;
 
   /*Colores neutros */
   --color-grey-10: #e5e5e5;
