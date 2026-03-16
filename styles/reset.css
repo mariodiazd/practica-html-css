@@ -41,6 +41,7 @@
 :where(input, button, textarea, select) {
   font-family: inherit;
   font-size: inherit;
+  color: inherit;
 }
 
 :where(a) {
