@@ -14,7 +14,3 @@
   align-items: baseline;
   gap: var(--space-4);
 }
-
-.cta-promo__actions {
-  margin-top: var(--space-4);
-}
