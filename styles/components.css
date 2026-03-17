@@ -36,7 +36,7 @@
         rgba(0, 0, 0, 0.7) 75%,
         rgba(0, 0, 0, 1) 100%
       ),
-      url(../assets/img/bg-landing-main.jpeg);
+      url(../assets/img/landing/bg-landing-main.jpeg);
     background-position: top;
     background-size: cover;
     border-block: 5px solid var(--color-primary-black);
@@ -120,10 +120,15 @@
   }
 
   .cta-promo {
-    padding: 0 var(--space-8);
     position: relative;
+    z-index: 20;
+    top: -1rem;
+    padding: 0 var(--space-8);
 
     .cta-promo__banner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
       max-width: var(--xl);
       padding: var(--space-8) var(--space-4) var(--space-6) var(--space-4);
       border-radius: var(--radius-lg);
@@ -136,10 +141,64 @@
     }
     .cta-promo__icon {
       position: absolute;
-      z-index: 20;
       top: -4rem;
       scale: 0.7;
     }
+  }
+
+  @media (min-width: 768px) {
+    .cta-promo {
+      display: flex;
+      top: -2rem;
+
+      .cta-promo__banner {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: var(--space-4) var(--space-4);
+      }
+      .cta-promo__icon {
+        position: relative;
+        top: 0;
+        scale: 0.9;
+        translate: 0 0;
+        margin-right: var(--space-8);
+      }
+    }
+  }
+
+  .carousel {
+    height: 300px;
+    padding: 10px;
+
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+
+    columns: 1;
+    text-align: center;
+  }
+
+  .carousel::column {
+    scroll-snap-align: center;
+  }
+
+  .carousel__item {
+    display: inline-block;
+    height: 100%;
+    width: 200px;
+
+    background-color: #333333;
+    border: 1px solid #dddddd;
+    padding: 20px;
+    margin: 0 10px;
+
+    text-align: left;
+  }
+
+  .carousel__img {
+    height: 120px;
   }
 }
 
