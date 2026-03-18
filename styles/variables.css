@@ -4,8 +4,8 @@
   --color-primary-100: #eb3942;
   --color-primary-200: #c11119;
   --color-primary-300: #f50723;
-  --color-primary-black: #000000;
-  --color-primary-white: #ffffff;
+  --color-dark: #000000;
+  --color-light: #ffffff;
   --color-secondary-100: #0071eb;
   --color-secondary-200: #448ef4;
   --color-secondary-300: #54b9c5;
@@ -45,10 +45,10 @@
   --fontsize-hero: clamp(2.5rem, 5vw, 4.5rem);
 
   /* Font weight */
-  --font-weight-light: 200;
-  --font-weight-regular: 400;
-  --font-weight-medium: 600;
-  --font-weight-bold: 800;
+  --font-light: 200;
+  --font-regular: 400;
+  --font-medium: 600;
+  --font-bold: 800;
 
   --line-height-tighter: 1.1;
   --line-height-tight: 1.3;
