@@ -1,6 +1,6 @@
 body {
-  background-color: var(--color-primary-black);
-  color: var(--color-primary-white);
+  background-color: var(--color-dark);
+  color: var(--color-light);
   font-family: var(--font-body);
 }
 
@@ -8,5 +8,5 @@ h1,
 h2,
 h3,
 h4 {
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-bold);
 }
