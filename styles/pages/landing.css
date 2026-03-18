@@ -13,7 +13,7 @@
     url(../../assets/img/landing/bg-landing-main.jpeg);
   background-position: top;
   background-size: cover;
-  border-block: 5px solid var(--color-primary-black);
+  border-block: 5px solid var(--color-dark);
 
   display: flex;
   flex-direction: column;
@@ -144,5 +144,5 @@
 }
 
 .trends {
-  padding-inline: var(--space-4);
+  padding-inline: var(--space-8);
 }
