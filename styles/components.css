@@ -4,7 +4,7 @@
   .carousel {
     display: grid;
     grid-auto-flow: column;
-    grid-auto-columns: 8.75rem;
+    grid-auto-columns: 7rem;
     gap: var(--space-5);
 
     overflow-x: auto;
@@ -13,26 +13,46 @@
     scrollbar-width: none;
     scroll-snap-type: x mandatory;
     padding: var(--space-4);
-    scroll-padding: var(--space-4);
+    scroll-padding: var(--space-18);
     container-type: inline-size scroll-state;
     max-inline-size: 100dvw;
     anchor-name: --carousel;
 
     .carousel__slide {
-      scroll-snap-align: center;
+      scroll-snap-align: left;
       container-type: scroll-state;
 
       padding: 0;
       display: inline-grid;
       counter-increment: item;
 
-      .card {
+      .carousel__card {
+        position: relative;
         display: inline-flex;
         place-items: center;
         place-content: center;
+        anchor-name: --carousel-card;
 
         .card__img {
           border-radius: var(--space-4);
+        }
+
+        .carousel__count {
+          position: absolute;
+          bottom: 0;
+          left: -0.5rem;
+          position-anchor: --carousel-card;
+          font-size: 4rem;
+          font-weight: var(--font-bold);
+          color: var(--color-dark);
+          -webkit-text-stroke: 0.25rem var(--color-light);
+        }
+
+        .carousel__count::before {
+          content: attr(data-count);
+          -webkit-text-fill-color: var(--color-dark);
+          -webkit-text-stroke: 0;
+          position: absolute;
         }
       }
     }
@@ -48,9 +68,10 @@
       border: none;
       border-radius: var(--radius-md);
       padding-inline: var(--space-1);
-      color: var(--color-primary-white);
+      color: var(--color-light);
       content: url(../assets/img/chevron.svg);
       cursor: pointer;
+      transition: opacity 0.3s;
     }
 
     &::scroll-button(right) {
@@ -67,6 +88,18 @@
     &::scroll-button(*):disabled {
       background-color: var(--color-transparent-black);
       cursor: auto;
+      opacity: 0;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .carousel {
+      grid-auto-columns: 8.75rem;
+    }
+  }
+  @media (min-width: 1280px) {
+    .carousel {
+      grid-auto-columns: 11.25rem;
     }
   }
 }
@@ -98,7 +131,7 @@
   .btn,
   .select {
     border-radius: var(--radius-sm);
-    font-weight: var(--font-weight-medium);
+    font-weight: var(--font-medium);
   }
 
   .btn {
@@ -124,7 +157,7 @@
 
     .select {
       appearance: none;
-      background-color: var(--color-primary-black);
+      background-color: var(--color-dark);
       padding: var(--space-2) var(--space-6) var(--space-2) var(--space-4);
       font-size: var(--fontsize-sm);
       border: 1px solid var(--color-grey-100);
@@ -144,7 +177,7 @@
     padding: var(--space-3) var(--space-5);
     border: 1px solid var(--color-grey-50);
     border-radius: var(--radius-md);
-    color: var(--color-primary-white);
+    color: var(--color-light);
   }
 
   .input::placeholder {
