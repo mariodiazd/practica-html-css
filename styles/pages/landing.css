@@ -145,4 +145,5 @@
 
 .trends {
   padding-inline: var(--space-8);
+  overflow-x: clip;
 }
