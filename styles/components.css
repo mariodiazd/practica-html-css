@@ -6,11 +6,9 @@
     grid-auto-flow: column;
     grid-auto-columns: 7rem;
     gap: var(--space-5);
-
     overflow-x: auto;
     scroll-behavior: smooth;
     overscroll-behavior-x: contain;
-    scrollbar-width: none;
     scroll-snap-type: x mandatory;
     padding: var(--space-4);
     scroll-padding: var(--space-18);
@@ -26,73 +24,36 @@
       padding: 0;
       display: inline-grid;
       counter-increment: item;
+    }
+    .carousel__card {
+      position: relative;
+      display: inline-flex;
+      place-items: center;
+      place-content: center;
+      anchor-name: --carousel-card;
+    }
+    .card__img {
+      border-radius: var(--space-4);
+    }
 
-      .carousel__card {
-        position: relative;
-        display: inline-flex;
-        place-items: center;
-        place-content: center;
-        anchor-name: --carousel-card;
+    .carousel__count {
+      position: absolute;
+      bottom: 0;
+      left: -0.5rem;
+      position-anchor: --carousel-card;
+      font-size: 4rem;
+      font-weight: var(--font-bold);
+      color: var(--color-dark);
+      -webkit-text-stroke: 0.25rem var(--color-light);
+    }
 
-        .card__img {
-          border-radius: var(--space-4);
-        }
-
-        .carousel__count {
-          position: absolute;
-          bottom: 0;
-          left: -0.5rem;
-          position-anchor: --carousel-card;
-          font-size: 4rem;
-          font-weight: var(--font-bold);
-          color: var(--color-dark);
-          -webkit-text-stroke: 0.25rem var(--color-light);
-        }
-
-        .carousel__count::before {
-          content: attr(data-count);
-          -webkit-text-fill-color: var(--color-dark);
-          -webkit-text-stroke: 0;
-          position: absolute;
-        }
-      }
+    .carousel__count::before {
+      content: attr(data-count);
+      -webkit-text-fill-color: var(--color-dark);
+      -webkit-text-stroke: 0;
+      position: absolute;
     }
   }
-
-  .carousel--scroll-buttons {
-    &::scroll-button(*) {
-      position: fixed;
-      position-anchor: --carousel;
-      position-visibility: always;
-      height: 60%;
-      background-color: var(--color-grey-900);
-      border: none;
-      border-radius: var(--radius-md);
-      padding-inline: var(--space-1);
-      color: var(--color-light);
-      content: url(../assets/img/chevron.svg);
-      cursor: pointer;
-      transition: opacity 0.3s;
-    }
-
-    &::scroll-button(right) {
-      position-area: inline-end center;
-      margin-right: var(--space-4);
-    }
-
-    &::scroll-button(left) {
-      position-area: inline-start center;
-      margin-left: var(--space-4);
-      rotate: 180deg;
-    }
-
-    &::scroll-button(*):disabled {
-      background-color: var(--color-transparent-black);
-      cursor: auto;
-      opacity: 0;
-    }
-  }
-
   @media (min-width: 1024px) {
     .carousel {
       grid-auto-columns: 8.75rem;
@@ -102,6 +63,48 @@
     .carousel {
       grid-auto-columns: 11.25rem;
     }
+  }
+
+  @supports selector(::scroll-button(*)) {
+    .carousel {
+      scrollbar-width: none;
+    }
+    .carousel--scroll-buttons {
+      &::scroll-button(*) {
+        position: fixed;
+        position-anchor: --carousel;
+        position-visibility: always;
+        height: 60%;
+        background-color: var(--color-grey-900);
+        border: none;
+        border-radius: var(--radius-md);
+        padding-inline: var(--space-1);
+        color: var(--color-light);
+        content: url(../assets/img/chevron.svg);
+        cursor: pointer;
+        transition: opacity 0.3s;
+      }
+
+      &::scroll-button(right) {
+        position-area: inline-end center;
+        margin-right: var(--space-4);
+      }
+
+      &::scroll-button(left) {
+        position-area: inline-start center;
+        margin-left: var(--space-4);
+        rotate: 180deg;
+      }
+
+      &::scroll-button(*):disabled {
+        background-color: var(--color-transparent-black);
+        cursor: auto;
+        opacity: 0;
+      }
+    }
+  }
+  @supports not selector(::scroll-button(*)) {
+    /* Estilos si no soporta scroll-button */
   }
 }
 
