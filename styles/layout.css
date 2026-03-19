@@ -3,8 +3,27 @@
   margin: 0 auto;
 }
 
+.header {
+  position: absolute;
+  z-index: 10;
+  width: 100%;
+  left: 50%;
+  translate: -50% 0;
+  padding: var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .header__logo {
+    width: 6rem;
+  }
+}
 @media (min-width: 1280px) {
-  .container {
+}
+
+@media (min-width: 1280px) {
+  .container,
+  .header {
     max-width: var(--2xl);
   }
 }
