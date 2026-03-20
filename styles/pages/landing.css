@@ -93,11 +93,23 @@
   }
 }
 
+@property --color-gradient-start {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: #261733;
+}
+@property --color-gradient-end {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: #151a3f;
+}
+
 .cta-promo {
   position: relative;
   z-index: 20;
   top: -1rem;
   padding: 0 var(--space-8);
+  transition: scale 0.3s;
 
   .cta-promo__banner {
     display: flex;
@@ -106,8 +118,14 @@
     max-width: var(--xl);
     padding: var(--space-8) var(--space-4) var(--space-6) var(--space-4);
     border-radius: var(--radius-lg);
-    background: linear-gradient(91deg, #261733, #151a3f);
-
+    transition:
+      --color-gradient-start 0.4s,
+      --color-gradient-end 0.4s;
+    background: linear-gradient(
+      90deg,
+      var(--color-gradient-start),
+      var(--color-gradient-end)
+    );
     .cta-promo__heading {
       font-size: 1.25rem;
       line-height: var(--line-height-tight);
@@ -117,6 +135,13 @@
     position: absolute;
     top: -4rem;
     scale: 0.7;
+  }
+  &:hover {
+    scale: 1.05;
+  }
+  &:hover .cta-promo__banner {
+    --color-gradient-start: #442360;
+    --color-gradient-end: #1e276d;
   }
 }
 
