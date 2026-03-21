@@ -2,7 +2,7 @@ body {
   background-color: var(--color-dark);
   color: var(--color-light);
   font-family: var(--font-body);
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 h1,
