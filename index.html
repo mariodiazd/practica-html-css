@@ -35,8 +35,8 @@
         <h1 class="hero__heading">Películas y series sin límites y mucho más</h1>
         <p class="hero__text">A partir de 6,99 €. Cancela cuando quieras.</p>
         <p class="hero__text">¿Quieres ver algo ya? Escribe tu dirección de correo para crear una suscripción a Netflix o reactivarla.</p>
-        <form action="" class="actions hero__actions">
-          <input class="input full" type="email" name="email" id="landing-email" placeholder="Dirección de correo">
+        <form action="" class="actions actions--hero">
+          <input class="input--text" type="email" name="email" id="landing-email" placeholder="Dirección de correo">
           <button class="btn btn--md" type="submit">Empezar</button>
         </form>
       </div>
@@ -225,7 +225,7 @@
         </div>
         <div class="cta-promo__banner">
           <div class="cta-promo__content">
-            <h3 class="cta-promo__heading">Todo lo que te encanta de Netflix por solo 6,99 €.</h3>
+            <h2 class="cta-promo__heading">Todo lo que te encanta de Netflix por solo 6,99 €.</h2>
             <p>Elige nuestro plan más asequible, que tiene anuncios</p>
           </div>
           <div class="cta-promo__actions">
@@ -235,75 +235,410 @@
       </div>
     </section>
 
-    <section class="container">
-      <div class="trends">
-        <div class="carousel carousel--scroll-buttons">
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="1">1</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-1.webp" alt="Esa noche">
-            </div>
+    <section class="container section">
+      <h2 class="section__heading">Tendencias ahora</h2>
+      <div class="carousel carousel--scroll-buttons">
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="1">1</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-1.webp" alt="Esa noche">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="2">2</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-2.webp" alt="Los Bridgerton">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="2">2</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-2.webp" alt="Los Bridgerton">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="3">3</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-3.webp" alt="Salvador">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="3">3</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-3.webp" alt="Salvador">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="4">4</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-4.webp" alt="Machos Alfa">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="4">4</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-4.webp" alt="Machos Alfa">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="5">5</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-5.webp" alt="Stranger Things">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="5">5</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-5.webp" alt="Stranger Things">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="6">6</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-6.webp" alt="El asesino de TikTok">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="6">6</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-6.webp" alt="El asesino de TikTok">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="7">7</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-7.webp" alt="Los dinosaurios">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="7">7</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-7.webp" alt="Los dinosaurios">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="8">8</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-8.webp" alt="La reina del flow">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="8">8</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-8.webp" alt="La reina del flow">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="9">9</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-9.webp" alt="Máquina de guerra">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="9">9</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-9.webp" alt="Máquina de guerra">
           </div>
-          <div class="carousel__slide">
-            <div class="carousel__card">
-              <span class="carousel__count" data-count="10">10</span>
-              <img class="card__img" src="./assets/img/landing/trends/img-trends-10.webp" alt="One piece">
-            </div>
+        </div>
+        <div class="carousel__slide">
+          <div class="carousel__card">
+            <span class="carousel__count" data-count="10">10</span>
+            <img class="card__img" src="./assets/img/landing/trends/img-trends-10.webp" alt="One piece">
           </div>
         </div>
       </div>
     </section>
 
+    <section class="container section">
+      <h2 class="section__heading">Más motivos para suscribirte</h2>
+      <div class="card-group">
+        <div class="card card--landing">
+          <div>
+            <h3>Disfruta en tu tele</h3>
+            <p>Smart TV, Playstation, Xbox, Chromecast, Apple TV, reproductores Blu-ray y muchos más.</p>
+          </div>
+          <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
+            <g id="television-core-small">
+              <path id="Vector" fill="url(#paint0_radial_5179_1308)" fill-rule="evenodd" d="M37.2 53.4a1.2 1.2 0 0 0-1.2-1.2h-1.2a1.2 1.2 0 0 0-1.2 1.2v2.864c0 .649-.517 1.18-1.165 1.21q-3.203.15-6.38.627l-6.611.992a2.4 2.4 0 0 0-2.044 2.373v.633a.6.6 0 0 0 .6.6h34.8a.6.6 0 0 0 .6-.6v-.633a2.4 2.4 0 0 0-2.044-2.373l-6.61-.992a63 63 0 0 0-6.38-.627 1.22 1.22 0 0 1-1.166-1.21z" clip-rule="evenodd" />
+              <path id="Vector_2" fill="url(#paint1_radial_5179_1308)" d="M18.6 60.739c0-.508.359-.943.86-1.028 2.56-.433 10.299-1.66 15.94-1.66 5.642 0 13.38 1.227 15.94 1.66.501.085.86.52.86 1.028a.262.262 0 0 1-.303.261c-1.775-.293-10.927-1.76-16.497-1.76S20.678 60.708 18.903 61a.262.262 0 0 1-.303-.261" />
+              <path id="Vector_3" fill="url(#paint2_linear_5179_1308)" d="M63 12H9a1.8 1.8 0 0 0-1.8 1.8v37.8A1.8 1.8 0 0 0 9 53.4h54a1.8 1.8 0 0 0 1.8-1.8V13.8A1.8 1.8 0 0 0 63 12" />
+              <path id="Vector_4" fill="url(#paint3_radial_5179_1308)" d="M63 12H9a1.8 1.8 0 0 0-1.8 1.8v37.8A1.8 1.8 0 0 0 9 53.4h54a1.8 1.8 0 0 0 1.8-1.8V13.8A1.8 1.8 0 0 0 63 12" />
+              <path id="Vector_5" fill="url(#paint4_radial_5179_1308)" fill-rule="evenodd" d="M9 12.6h54a1.2 1.2 0 0 1 1.2 1.2v36.6H7.8V13.8A1.2 1.2 0 0 1 9 12.6M7.2 50.4V13.8A1.8 1.8 0 0 1 9 12h54a1.8 1.8 0 0 1 1.8 1.8v37.8a1.8 1.8 0 0 1-1.8 1.8H9a1.8 1.8 0 0 1-1.8-1.8z" clip-rule="evenodd" />
+              <path id="Vector_6" fill="url(#paint5_radial_5179_1308)" d="M35.4 52.8c.994 0 1.8-.403 1.8-.9s-.806-.9-1.8-.9-1.8.403-1.8.9.806.9 1.8.9" />
+            </g>
+            <defs>
+              <radialGradient id="paint0_radial_5179_1308" cx="0" cy="0" r="1" gradientTransform="rotate(118.526 10.484 39.65)scale(55.1579 46.2871)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#802600" />
+                <stop offset=".333" stop-color="#6f181d" />
+                <stop offset=".667" stop-color="#5b1333" />
+                <stop offset="1" stop-color="#391945" />
+              </radialGradient>
+              <radialGradient id="paint1_radial_5179_1308" cx="0" cy="0" r="1" gradientTransform="rotate(158.116 18.871 31.457)scale(32.7275 42.219)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint3_radial_5179_1308" cx="0" cy="0" r="1" gradientTransform="matrix(0 25.9571 -25.8545 0 38.618 23.829)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1c0e20" stop-opacity="0" />
+                <stop offset="1" stop-color="#1c0e20" />
+              </radialGradient>
+              <radialGradient id="paint4_radial_5179_1308" cx="0" cy="0" r="1" gradientTransform="rotate(144.293 23.748 18.793)scale(47.2897 44.8232)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ef7744" />
+                <stop offset=".333" stop-color="#e50914" />
+                <stop offset=".667" stop-color="#a70d53" />
+                <stop offset="1" stop-color="#792a95" />
+              </radialGradient>
+              <radialGradient id="paint5_radial_5179_1308" cx="0" cy="0" r="1" gradientTransform="rotate(135 7.626 33.243)scale(4.58735)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#ffbdc0" />
+                <stop offset=".667" stop-color="#f89dc6" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <linearGradient id="paint2_linear_5179_1308" x1="10.473" x2="56.175" y1="14.957" y2="51.481" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99161d" />
+                <stop offset=".245" stop-color="#ca005b" />
+                <stop offset=".347" stop-color="#ff479a" />
+                <stop offset=".469" stop-color="#cc3cff" />
+                <stop offset=".736" stop-color="#bc1a22" />
+                <stop offset="1" stop-color="#c94ff5" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="card card--landing">
+          <div>
+            <h3>Descárgate tus favoritas para verlas sin conexión</h3>
+            <p>Guarda tus títulos favoritos fácilmente para que siempre tengas algo para ver.</p>
+          </div>
+          <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
+            <g id="download-core-small">
+              <path id="Vector" fill="url(#paint0_radial_5179_7940)" d="M36 70.2c18.888 0 34.2-15.311 34.2-34.2C70.2 17.114 54.888 1.8 36 1.8S1.8 17.114 1.8 36c0 18.89 15.312 34.2 34.2 34.2" />
+              <path id="Vector_2" fill="url(#paint1_radial_5179_7940)" d="M64.766 36.195c.755 15.397-10.975 27.387-26.2 26.782C23.344 62.372 10.39 49.4 9.635 34.003S20.61 6.616 35.834 7.221c15.223.605 28.176 13.577 28.932 28.974" opacity=".4" />
+              <path id="Vector_3" fill="url(#paint2_radial_5179_7940)" d="M62.366 37.996c.755 15.396-10.975 27.387-26.2 26.782C20.944 64.173 7.99 51.2 7.235 35.804S18.21 8.417 33.434 9.022c15.223.605 28.176 13.577 28.932 28.974" />
+              <path id="Vector_4" fill="url(#paint3_radial_5179_7940)" d="M64.766 36.195c.755 15.397-10.975 27.387-26.2 26.782C23.344 62.372 10.39 49.4 9.635 34.003S20.61 6.616 35.834 7.221c15.223.605 28.176 13.577 28.932 28.974" opacity=".5" />
+              <path id="Vector_5" fill="url(#paint4_radial_5179_7940)" d="M36.9 60.6c11.764 0 21.3-9.536 21.3-21.3S48.664 18 36.9 18s-21.3 9.536-21.3 21.3 9.536 21.3 21.3 21.3" opacity=".6" />
+              <path id="Vector_6" fill="url(#paint5_radial_5179_7940)" fill-rule="evenodd" d="m39.085 42.273 7.254-6.513 2.556 2.754-9.983 8.963-1.065.956-1.24-.956-11.617-8.963 2.053-2.754 8.442 6.513L33.6 21.602h3.6z" clip-rule="evenodd" />
+              <path id="Vector_7" fill="url(#paint6_radial_5179_7940)" fill-rule="evenodd" d="M61.657 34.962c.126.427.734.361.712-.084C61.696 21.137 50.151 9.56 36.582 9.02a23.6 23.6 0 0 0-6.105.54c-.402.09-.32.648.093.665 14.44.573 27.055 11.072 31.087 24.737" clip-rule="evenodd" opacity=".4" />
+            </g>
+            <defs>
+              <radialGradient id="paint0_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="rotate(-90 36.092 .092)scale(34.3829)" gradientUnits="userSpaceOnUse">
+                <stop offset=".782" stop-color="#982dbe" />
+                <stop offset=".907" stop-color="#b038dc" stop-opacity=".2" />
+                <stop offset="1" stop-color="#e4a1fa" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paint1_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="rotate(135 22.334 21.025)scale(49.9836)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#ffbdc0" />
+                <stop offset=".667" stop-color="#f89dc6" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint2_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="rotate(135 22.321 20.782)scale(53.1037)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffa984" />
+                <stop offset=".333" stop-color="#ff787f" />
+                <stop offset=".667" stop-color="#f45fa2" />
+                <stop offset="1" stop-color="#c44af1" />
+              </radialGradient>
+              <radialGradient id="paint3_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="rotate(135 22.334 21.025)scale(49.9836)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#ffbdc0" />
+                <stop offset=".667" stop-color="#f89dc6" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint4_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="translate(36.9 39.3)scale(21.3)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paint5_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="rotate(39.523 -29.077 59.473)scale(15.5567)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ef7744" />
+                <stop offset=".241" stop-color="#e50914" />
+                <stop offset="1" stop-color="#792a95" />
+              </radialGradient>
+              <radialGradient id="paint6_radial_5179_7940" cx="0" cy="0" r="1" gradientTransform="matrix(-30 0 0 -30 50.7 21.3)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="card card--landing">
+          <div>
+            <h3>Disfruta en todas partes</h3>
+            <p>Ve en streaming todas las películas y series en tu móvil, tableta, ordenador y televisor.</p>
+          </div>
+          <svg class="card__icon" width=" 72" height="72" fill="none" viewBox="0 0 72 72">
+            <g id="telescope-core-small">
+              <path id="Vector" fill="url(#paint0_radial_5179_1664)" d="m24.05 36.602 9.55 9.788-15.797 10.473s-1.914.835-4.178-1.6-1.501-4.025-1.501-4.025z" />
+              <path id="Vector_2" fill="url(#paint1_radial_5179_1664)" d="M25.034 34.2 36 46.15l-10.938 7.653s-3.233 1.294-6.963-2.787-2.18-6.507-2.18-6.507z" />
+              <path id="Vector_3" fill="url(#paint2_radial_5179_1664)" d="m39 13.02 20.1 20.659-26.568 16.735s-3.786-.159-8.134-4.924-2.988-9.68-2.988-9.68z" />
+              <path id="Vector_4" fill="url(#paint3_radial_5179_1664)" d="M57.67 15.352c5.434 5.929 6.316 13.936 1.969 17.885s-12.276 2.344-17.71-3.586-6.315-13.936-1.968-17.885 12.276-2.343 17.71 3.586" />
+              <path id="Vector_5" fill="url(#paint4_radial_5179_1664)" d="M58.379 31.255c-3.567 3.248-10.165 1.827-14.737-3.175s-5.387-11.69-1.82-14.938 10.164-1.827 14.736 3.175 5.387 11.69 1.82 14.938" />
+              <path id="Vector_6" fill="url(#paint5_radial_5179_1664)" d="M59.678 28.823c.898-4.645-.024-8.23-3.518-12.203-3.494-3.974-8.81-5.754-12.38-3.86-4.409 2.338 4.593.836 9.678 6.821 4.368 5.143 5.394 13.52 6.22 9.242" opacity=".85" />
+              <path id="Vector_7" fill="url(#paint6_radial_5179_1664)" d="M50.398 25.245c.057 1.479-1.105 2.523-2.595 2.332s-2.744-1.545-2.801-3.024 1.105-2.522 2.595-2.331 2.744 1.544 2.8 3.023" opacity=".4" />
+              <path id="Vector_8" fill="url(#paint7_radial_5179_1664)" d="M36.922 21.004 26.426 34.363c-.096 2.097 1.864 5.19 3.607 6.471L41.234 29.91c-1.634-1.71-4.275-5.808-4.312-8.906" opacity=".6" />
+              <path id="Vector_9" fill="url(#paint8_linear_5179_1664)" fill-rule="evenodd" d="m20.058 9.602 1.421 2.117L24 11.065l-1.642 1.962 1.42 2.117-2.436-.904-1.642 1.962.137-2.521-2.437-.905 2.52-.653zm38.718 43.2.186 3.666 3.438.95-3.323 1.317.187 3.667-2.24-2.854-3.323 1.316 1.939-3.08-2.24-2.853 3.438.95zM15.206 24.21l.67-3.208-2.397 2.194-2.794-1.64 1.313 2.997L9.6 26.748l3.209-.343 1.312 2.997.67-3.209L18 25.85z" clip-rule="evenodd" />
+            </g>
+            <defs>
+              <radialGradient id="paint0_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(135 11.571 23.949)scale(34.9134)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint1_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(135 15.643 22.471)scale(44.5477 44.5279)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ef7744" />
+                <stop offset=".333" stop-color="#e50914" />
+                <stop offset=".667" stop-color="#a70d53" />
+                <stop offset="1" stop-color="#792a95" />
+              </radialGradient>
+              <radialGradient id="paint2_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(135 15.122 23.314)scale(31.8127)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fb540d" />
+                <stop offset=".333" stop-color="#e50914" />
+                <stop offset=".667" stop-color="#a70d53" />
+                <stop offset="1" stop-color="#792a95" />
+              </radialGradient>
+              <radialGradient id="paint3_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(134.326 25.74 19.498)scale(24.0433 24.0367)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#ffbdc0" />
+                <stop offset=".667" stop-color="#f89dc6" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint4_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(141.875 22.39 19.643)scale(9.87138 12.8159)" gradientUnits="userSpaceOnUse">
+                <stop offset=".307" stop-color="#f89dc6" />
+                <stop offset=".645" stop-color="#e75094" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint5_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(135 24.67 19.357)scale(13.1522)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paint6_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(131.079 19.395 22.681)scale(5.08644 6.006)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paint7_radial_5179_1664" cx="0" cy="0" r="1" gradientTransform="rotate(137.622 12.79 21.715)scale(13.5764)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffa984" />
+                <stop offset="1" stop-color="#f7636b" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="paint8_linear_5179_1664" x1="44.65" x2="24.25" y1="27.902" y2="48.302" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ef7744" />
+                <stop offset=".333" stop-color="#e50914" />
+                <stop offset=".667" stop-color="#a70d53" />
+                <stop offset="1" stop-color="#792a95" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="card card--landing">
+          <div>
+            <h3>Crea perfiles infantiles</h3>
+            <p>Deja que los niños vivan aventuras con sus personajes favoritos en un espacio diseñado exclusivamente para ellos, gratis con tu suscripción.</p>
+          </div>
+          <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
+            <g id="profiles-core-small">
+              <path id="Vector" fill="url(#paint0_radial_5179_7919)" d="M10.8 15.6a4.8 4.8 0 0 1 4.8-4.8h25.2a4.8 4.8 0 0 1 4.8 4.8v25.2a4.8 4.8 0 0 1-4.8 4.8H15.6a4.8 4.8 0 0 1-4.8-4.8z" />
+              <path id="Vector_2" fill="url(#paint1_radial_5179_7919)" d="M9.6 14.402a4.8 4.8 0 0 1 4.8-4.8h25.2a4.8 4.8 0 0 1 4.8 4.8v25.2a4.8 4.8 0 0 1-4.8 4.8H14.4a4.8 4.8 0 0 1-4.8-4.8z" />
+              <path id="Vector_3" fill="url(#paint2_radial_5179_7919)" d="M18.6 21.9a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0" />
+              <path id="Vector_4" fill="url(#paint3_radial_5179_7919)" d="M39.6 21.9a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0" />
+              <path id="Vector_5" fill="url(#paint4_radial_5179_7919)" d="M23.671 29.45a.9.9 0 1 0-.917 1.55c1.071.635 4.015 1.775 7.883 1.775s6.813-1.14 7.884-1.775a.9.9 0 1 0-.917-1.549c-.785.465-3.41 1.524-6.966 1.524s-6.182-1.059-6.967-1.524" />
+              <path id="Vector_6" fill="url(#paint5_radial_5179_7919)" d="M19.2 44.402h9l4.2-16.8a8.72 8.72 0 0 0-5.108 3.803z" opacity=".35" />
+              <path id="Vector_7" fill="url(#paint6_radial_5179_7919)" d="M27.6 32.402a4.8 4.8 0 0 1 4.8-4.8h25.2a4.8 4.8 0 0 1 4.8 4.8v25.2a4.8 4.8 0 0 1-4.8 4.8H32.4a4.8 4.8 0 0 1-4.8-4.8z" />
+              <path id="Vector_8" fill="url(#paint7_radial_5179_7919)" d="M36.6 39.9a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0" />
+              <path id="Vector_9" fill="url(#paint8_radial_5179_7919)" d="M57.6 39.9a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0" />
+              <path id="Vector_10" fill="url(#paint9_radial_5179_7919)" d="M41.821 47.603a.9.9 0 1 0-.917 1.548c1.071.635 4.015 1.776 7.883 1.776s6.813-1.141 7.884-1.776a.9.9 0 1 0-.917-1.549c-.785.465-3.41 1.525-6.966 1.525s-6.182-1.06-6.967-1.525" />
+            </g>
+            <defs>
+              <radialGradient id="paint0_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(135 15.874 16.937)scale(32.8097)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint1_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(133.87 29.347 17.636)scale(75.3216)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#ffbdc0" />
+                <stop offset=".667" stop-color="#f89dc6" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint2_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(133.939 27.79 18.367)scale(68.7426 55.9547)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint3_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(133.939 27.79 18.367)scale(68.7426 55.9547)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint4_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(133.939 27.79 18.367)scale(68.7426 55.9548)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#99421d" />
+                <stop offset=".333" stop-color="#99161d" />
+                <stop offset=".667" stop-color="#7d1845" />
+                <stop offset="1" stop-color="#59216e" />
+              </radialGradient>
+              <radialGradient id="paint5_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(135 14.021 22.152)scale(23.3345)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffa984" />
+                <stop offset=".333" stop-color="#ff787f" />
+                <stop offset=".667" stop-color="#f45fa2" />
+                <stop offset="1" stop-color="#c44af1" />
+              </radialGradient>
+              <radialGradient id="paint6_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(135 24.749 27.65)scale(43.2749)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ef7744" />
+                <stop offset=".333" stop-color="#e50914" />
+                <stop offset=".667" stop-color="#a70d53" />
+                <stop offset="1" stop-color="#792a95" />
+              </radialGradient>
+              <radialGradient id="paint7_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(137.146 28.872 17.736)scale(73.6614 60.3576)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#fdf6f6" />
+                <stop offset=".667" stop-color="#fadce9" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint8_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(137.146 28.872 17.736)scale(73.6614 60.3576)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#fdf6f6" />
+                <stop offset=".667" stop-color="#fadce9" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+              <radialGradient id="paint9_radial_5179_7919" cx="0" cy="0" r="1" gradientTransform="rotate(137.146 28.872 17.736)scale(73.6614 60.3576)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffdccc" />
+                <stop offset=".333" stop-color="#fdf6f6" />
+                <stop offset=".667" stop-color="#fadce9" />
+                <stop offset="1" stop-color="#e4a1fa" />
+              </radialGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2 class="section__heading">Preguntas frecuentes</h2>
+      <div class="details-wrapper">
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Qué es Netflix?</summary>
+          <div class="details__content">
+            <p>
+              Netflix es un servicio de streaming que ofrece una amplia variedad de series, películas, títulos de anime, documentales y otros contenidos premiados en miles de dispositivos conectados a internet.
+            </p>
+            <p>
+              Puedes ver todo lo que quieras, cuando quieras, por una tarifa mensual reducida. ¡Siempre hay algo nuevo que descubrir, y cada semana se añaden nuevas series y películas!
+            </p>
+          </div>
+        </details>
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Cuánto cuesta Netflix?</summary>
+          <div class="details__content">
+            <p>
+              Disfruta de Netflix en tu smartphone, tableta, Smart TV, ordenador o dispositivo de streaming, todo por una tarifa mensual fija. Planes desde 6,99 € a 19,99 € al mes.
+            </p>
+          </div>
+        </details>
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Dónde puedo ver Netflix?</summary>
+          <div class="details__content">
+            <p>
+              Disfruta donde quieras y cuando quieras. Inicia sesión con tu cuenta de Netflix para disfrutar al instante de todo el contenido de Netflix.com desde tu ordenador personal o en cualquier dispositivo conectado a internet que ofrezca la aplicación de Netflix, entre ellos, smart TV, smartphones, tabletas, reproductores multimedia de streaming y consolas de juegos.
+            </p>
+            <p>
+              También puedes descargar tus series favoritas con la aplicación de iOS o Android. Usa las descargas para ver títulos dondequiera que vayas y cuando no dispongas de conexión a internet. Netflix siempre te acompaña.
+            </p>
+          </div>
+        </details>
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Cómo cancelo?</summary>
+          <div class="details__content">
+            <p>
+              Netflix es flexible. Puedes cancelar tu cuenta en línea con tan solo dos clics. Sin cargos por cancelación: activa o cancela tu cuenta en cualquier momento.
+            </p>
+          </div>
+        </details>
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Qué puedo ver en Netflix?</summary>
+          <div class="details__content">
+            <p>
+              Netflix dispone de una amplia biblioteca de originales de Netflix galardonados, títulos de anime, series de TV, documentales, largometrajes y otros contenidos. Ve todo el contenido que quieras, cuando quieras.
+            </p>
+          </div>
+        </details>
+        <details class="details" name="faq">
+          <summary class="details__summary">¿Es Netflix bueno para los niños?</summary>
+          <div class="details__content">
+            <p>
+              La experiencia infantil de Netflix se incluye en la suscripción para que los padres tengan el control mientras los niños disfrutan de series y películas familiares en su propio espacio.
+            </p>
+            <p>
+              Los perfiles infantiles incluyen controles parentales protegidos por PIN que te permiten restringir la calificación por edades del contenido que pueden ver los niños y bloquear determinados títulos que no quieras que vean.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="container section">
+      <p>¿Quieres ver algo ya? Escribe tu dirección de correo para crear una suscripción a Netflix o reactivarla.</p>
+      <form action="" class="actions actions--subscribe">
+        <input class="input--text full" type="email" name="email" id="landing-email" placeholder="Dirección de correo">
+        <button class="btn btn--md" type="submit">Empezar</button>
+      </form>
+    </section>
+
   </main>
-  <footer></footer>
+  <footer style="height: 200px;"></footer>
 </body>
 
 </html>
