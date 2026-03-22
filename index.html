@@ -306,8 +306,8 @@
       <div class="card-group">
         <div class="card card--landing">
           <div>
-            <h3>Disfruta en tu tele</h3>
-            <p>Smart TV, Playstation, Xbox, Chromecast, Apple TV, reproductores Blu-ray y muchos más.</p>
+            <h3 class="card__heading">Disfruta en tu tele</h3>
+            <p class="card__text">Smart TV, Playstation, Xbox, Chromecast, Apple TV, reproductores Blu-ray y muchos más.</p>
           </div>
           <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
             <g id="television-core-small">
@@ -360,8 +360,8 @@
         </div>
         <div class="card card--landing">
           <div>
-            <h3>Descárgate tus favoritas para verlas sin conexión</h3>
-            <p>Guarda tus títulos favoritos fácilmente para que siempre tengas algo para ver.</p>
+            <h3 class="card__heading">Descárgate tus favoritas para verlas sin conexión</h3>
+            <p class="card__text">Guarda tus títulos favoritos fácilmente para que siempre tengas algo para ver.</p>
           </div>
           <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
             <g id="download-core-small">
@@ -415,8 +415,8 @@
         </div>
         <div class="card card--landing">
           <div>
-            <h3>Disfruta en todas partes</h3>
-            <p>Ve en streaming todas las películas y series en tu móvil, tableta, ordenador y televisor.</p>
+            <h3 class="card__heading">Disfruta en todas partes</h3>
+            <p class="card__text">Ve en streaming todas las películas y series en tu móvil, tableta, ordenador y televisor.</p>
           </div>
           <svg class="card__icon" width=" 72" height="72" fill="none" viewBox="0 0 72 72">
             <g id="telescope-core-small">
@@ -483,8 +483,8 @@
         </div>
         <div class="card card--landing">
           <div>
-            <h3>Crea perfiles infantiles</h3>
-            <p>Deja que los niños vivan aventuras con sus personajes favoritos en un espacio diseñado exclusivamente para ellos, gratis con tu suscripción.</p>
+            <h3 class="card__heading">Crea perfiles infantiles</h3>
+            <p class="card__text">Deja que los niños vivan aventuras con sus personajes favoritos en un espacio diseñado exclusivamente para ellos, gratis con tu suscripción.</p>
           </div>
           <svg class="card__icon" width="72" height="72" fill="none" viewBox="0 0 72 72">
             <g id="profiles-core-small">
@@ -630,15 +630,61 @@
     </section>
 
     <section class="container section">
-      <p>¿Quieres ver algo ya? Escribe tu dirección de correo para crear una suscripción a Netflix o reactivarla.</p>
-      <form action="" class="actions actions--subscribe">
-        <input class="input--text full" type="email" name="email" id="landing-email" placeholder="Dirección de correo">
-        <button class="btn btn--md" type="submit">Empezar</button>
-      </form>
+      <div class="subscribe">
+        <p>¿Quieres ver algo ya? Escribe tu dirección de correo para crear una suscripción a Netflix o reactivarla.</p>
+        <form action="" class="actions actions--subscribe">
+          <input class="input--text" type="email" name="email" id="landing-email" placeholder="Dirección de correo">
+          <button class="btn btn--md" type="submit">Empezar</button>
+        </form>
+      </div>
     </section>
 
   </main>
-  <footer style="height: 200px;"></footer>
+  <footer class="container section">
+    <div class="footer">
+      <div class="footer__phone">
+        <p>¿Preguntas? Llama al <a href="tel:+34900759004">900 759 004</a></p>
+      </div>
+      <nav>
+        <ul class="footer__menu">
+          <li class="footer__menu-item"><a href="#">Preguntas frecuentes</a></li>
+          <li class="footer__menu-item"><a href="#">Centro de ayuda</a></li>
+          <li class="footer__menu-item"><a href="#">Cuenta</a></li>
+          <li class="footer__menu-item"><a href="#">Zona de prensa</a></li>
+          <li class="footer__menu-item"><a href="#">Inversores</a></li>
+          <li class="footer__menu-item"><a href="#">Empleo</a></li>
+          <li class="footer__menu-item"><a href="#">Canjear tarjetas regalo</a></li>
+          <li class="footer__menu-item"><a href="#">Comprar tarjetas regalo</a></li>
+          <li class="footer__menu-item"><a href="#">Formas de ver</a></li>
+          <li class="footer__menu-item"><a href="#">Términos de uso</a></li>
+          <li class="footer__menu-item"><a href="#">Privacidad</a></li>
+          <li class="footer__menu-item"><a href="#">Preferencias de cookies</a></li>
+          <li class="footer__menu-item"><a href="#">Información corporativa</a></li>
+          <li class="footer__menu-item"><a href="#">Contáctanos</a></li>
+          <li class="footer__menu-item"><a href="#">Prueba de velocidad</a></li>
+          <li class="footer__menu-item"><a href="#">Garantía legal</a></li>
+          <li class="footer__menu-item"><a href="#">Avisos legales</a></li>
+          <li class="footer__menu-item"><a href="#">Solo en Netflix</a></li>
+          <li class="footer__menu-item"><a href="#">Opciones de anuncios</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <div class="select-wrapper">
+          <select class="select select--language" name="language" id="language">
+            <option value="">
+              Idioma
+            </option>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <p class="footer__copyright-text">Netflix España</p>
+        <p class="footer__copyright-text">Esta página utiliza Google reCAPTCHA para garantizar que no eres un robot. <a class="footer__copyright-link" href="#">Más información.</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
