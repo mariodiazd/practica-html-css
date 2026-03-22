@@ -43,7 +43,7 @@
   font-size: inherit;
   color: inherit;
   border: 0;
-  border-radius: none;
+  border-radius: 0;
 }
 
 :where(button, a) {
