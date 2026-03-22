@@ -144,6 +144,7 @@
         display: none;
       }
     }
+
     .details__summary::after {
       content: url(../assets/img/icon-plus.svg);
       width: 1.5rem;
@@ -160,6 +161,25 @@
       background-color: var(--color-grey-600);
       padding: var(--space-4);
       border-top: 1px solid var(--color-dark);
+      font-size: var(--fontsize-md);
+    }
+    .details__content p {
+      margin-bottom: var(--space-4);
+    }
+
+    @media (min-width: 768px) {
+      .details__summary {
+        font-size: var(--fontsize-lg);
+        padding: var(--space-6);
+      }
+      .details__summary::after {
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+
+      .details__content {
+        font-size: var(--fontsize-lg);
+      }
     }
   }
 }
@@ -220,8 +240,7 @@
   }
 
   .input--text {
-    width: 100%;
-    flex-shrink: 0;
+    flex: 1 1 100%;
     background-color: var(--color-transparent-black);
     padding: var(--space-3) var(--space-5);
     border: 1px solid var(--color-grey-50);
