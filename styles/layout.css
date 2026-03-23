@@ -33,6 +33,11 @@
   & .header__logo {
     width: 6rem;
   }
+  @media (min-width: 1024px) {
+    & .header__logo {
+      width: 9rem;
+    }
+  }
 }
 
 .section {
