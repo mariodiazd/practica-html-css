@@ -110,6 +110,7 @@
 
 @media (min-width: 768px) {
   .actions--subscribe {
+    align-items: center;
     justify-content: center;
     flex-wrap: nowrap;
   }
