@@ -5,12 +5,12 @@
 
 @media (min-width: 1024px) {
   .container {
-    max-width: var(--lg);
+    max-width: calc(var(--xl) - (var(--space-20) * 2));
   }
 }
 @media (min-width: 1280px) {
   .container {
-    max-width: var(--xl);
+    max-width: calc(var(--2xl) - (var(--space-20) * 2));
   }
 }
 @media (min-width: 1440px) {

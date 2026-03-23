@@ -1,7 +1,7 @@
 .hero {
   z-index: 0;
   position: relative;
-  height: 65dvh;
+  height: 70dvh;
   background:
     linear-gradient(
       0deg,
@@ -40,12 +40,24 @@
       text-wrap: balance;
     }
   }
-  @media (min-width: 768px) {
+}
+@media (min-width: 768px) {
+  .hero {
     & .hero__heading {
       font-size: var(--fontsize-2xl);
     }
   }
-  @media (min-width: 1280px) {
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    height: 80dvh;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero {
+    height: 90dvh;
     & .hero__content {
       max-width: var(--md);
       & .hero__heading {
