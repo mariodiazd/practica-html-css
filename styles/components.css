@@ -84,7 +84,7 @@
         border-radius: var(--radius-md);
         padding-inline: var(--space-1);
         color: var(--color-light);
-        content: url(../assets/img/chevron.svg);
+        content: url(../assets/icons/icon-chevron.svg);
         cursor: pointer;
         transition: opacity 0.3s;
       }
@@ -146,7 +146,7 @@
     }
 
     & .details__summary::after {
-      content: url(../assets/img/icon-plus.svg);
+      content: url(../assets/icons/icon-plus.svg);
       width: 1.5rem;
       height: 1.5rem;
       position: absolute;
@@ -209,6 +209,26 @@
     font-size: var(--fontsize-md);
     padding: var(--space-3) var(--space-5);
   }
+  .btn--cta {
+    position: relative;
+    padding-right: var(--space-10);
+    &::after {
+      content: url(../assets/icons/icon-chevron.svg);
+      width: 1.5rem;
+      height: 1.5rem;
+      position: absolute;
+      top: 50%;
+      translate: 0 -50%;
+      right: var(--space-4);
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .btn--cta {
+      font-size: var(--fontsize-lg);
+    }
+  }
+
   .btn-promo {
     background-color: rgba(128, 128, 128, 0.4);
     padding: var(--space-3) var(--space-5);
@@ -240,6 +260,7 @@
   }
 
   .input--text {
+    height: stretch;
     flex: 1 1 100%;
     background-color: var(--color-transparent-black);
     padding: var(--space-3) var(--space-5);
