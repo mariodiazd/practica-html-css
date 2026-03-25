@@ -10,6 +10,7 @@
   --color-secondary-200: #448ef4;
   --color-secondary-300: #54b9c5;
   --color-success: #46d369;
+  --color-age-16: #ff5b20;
 
   /*Colores neutros */
   --color-grey-10: #e5e5e5;
@@ -27,6 +28,8 @@
   /*Transparencias */
   --color-transparent-white: rgba(255, 255, 255, 0.5);
   --color-transparent-black: rgba(0, 0, 0, 0.5);
+  --color-transparent-grey-50: rgba(120, 120, 120, 0.5);
+  --color-transparent-grey-80: rgba(120, 120, 120, 0.8);
 
   /*Tipografía */
 
