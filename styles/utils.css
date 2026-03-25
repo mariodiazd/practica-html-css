@@ -1,3 +1,7 @@
 .full {
   width: var(--full);
 }
+
+.active {
+  font-weight: var(--font-medium);
+}
