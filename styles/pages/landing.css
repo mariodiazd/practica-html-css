@@ -1,4 +1,14 @@
-.hero {
+@media (min-width: 1024px) {
+  .header--landing {
+    padding: var(--space-6);
+
+    & .header__logo--landing {
+      width: 9rem;
+    }
+  }
+}
+
+.hero--landing {
   z-index: 0;
   position: relative;
   height: 70dvh;
@@ -19,7 +29,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 0 var(--space-8);
+  padding-inline: var(--space-8);
   text-align: center;
 
   & .hero__content {
