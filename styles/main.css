@@ -7,4 +7,5 @@
 @import url('layout.css') layer(layout);
 @import url('components.css') layer(components);
 @import url('./pages/landing.css') layer(pages);
+@import url('./pages/browse.css') layer(pages);
 @import url('utils.css') layer(utils);
