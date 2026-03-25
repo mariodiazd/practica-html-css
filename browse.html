@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflis</title>
+  <meta name="description" content="Réplica de Netflix como práctica final del módulo HTML y CSS3">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+  <header class="container--full header header--browse">
+    <div class="header--browse__wrapper">
+      <div class="header__logo ">
+        <img src="assets/img/netflix-logo.svg" alt="Netflix Logo">
+      </div>
+      <nav class="navbar--mobile">
+        <div class="hamburguer-icon">
+          <div class="hambuerguer-icon__inner"></div>
+          <div class="hambuerguer-icon__inner"></div>
+          <div class="hambuerguer-icon__inner"></div>
+        </div>
+      </nav>
+      <nav class="navbar--desktop">
+        <ul class="navbar__link-group">
+          <li><a class="navbar__link active" href="#">Inicio</a></li>
+          <li><a class="navbar__link" href="#">Series</a></li>
+          <li><a class="navbar__link" href="#">Películas</a></li>
+          <li><a class="navbar__link" href="#">Juegos</a></li>
+          <li><a class="navbar__link" href="#">Novedades más vistas</a></li>
+          <li><a class="navbar__link" href="#">Mi lista</a></li>
+          <li><a class="navbar__link" href="#">Explorar por idiomas</a></li>
+        </ul>
+      </nav>
+    </div>
+    <ul class="actions actions--browse">
+      <li>
+        <a href="#"><img src="./assets/icons/icon-search.svg" alt="Icono barra de búsqueda"></a>
+      </li>
+      <li>
+        <a href="#">Infantil</a>
+      </li>
+      <li>
+        <a href="#"><img src="./assets/icons/icon-bell.svg" alt="Icono notificaciones">
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img class="profile-img" src="./assets/img/browse/img-profile-default.png" alt="Imagen de perfíl">
+        </a>
+      </li>
+    </ul>
+  </header>
+  <main>
+    <section class="container--full hero--browse">
+      <div class="hero--browse__content">
+        <img class="hero--browse__title" src="./assets/img/browse/img-hero-title.png" alt="Título Peaky Blinders">
+        <div class="hero--browse__info">
+          <h1 class="hero--browse__heading">Vuelve a ver la última temporada de esta aclamada serie.</h1>
+          <p class="hero--browse__text">Los Blinders se enfrentan a su mayor enemigo hasta el momento: el político fascista Oswald Mosley, quien se está alineando con Adolf Hitler y el nazismo</p>
+        </div>
+        <div class="hero--browse__actions">
+          <button class="btn btn--play">
+            <img src="./assets/icons/icon-play.svg" alt="Icono play">
+            Reproducir
+          </button>
+          <button class="btn btn--info">
+            <img src="./assets/icons/icon-info.svg" alt="Icono play">
+            Más información
+          </button>
+        </div>
+      </div>
+      <aside class="hero--browse__aside">
+        <div class="age-content age-content--16">
+          16+
+        </div>
+      </aside>
+    </section>
+  </main>
+</body>
+
+</html>
