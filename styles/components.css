@@ -272,7 +272,8 @@
     gap: var(--space-4);
     font-size: var(--fontsize-lg);
     font-weight: var(--font-regular);
-    padding: var(--space-2) var(--space-6);
+    padding: var(--space-3) var(--space-6);
+    flex: 1 1 auto;
   }
 
   .btn--play {
