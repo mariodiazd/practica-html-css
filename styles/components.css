@@ -346,9 +346,14 @@
 
 @layer age-content {
   .age-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 2rem;
     height: 1.5rem;
     border-radius: var(--radius-sm);
+    font-size: var(--fontsize-sm);
+    font-weight: var(--font-medium);
   }
 
   .age-content--16 {
