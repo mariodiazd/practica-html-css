@@ -334,7 +334,6 @@
   }
 
   .input--text {
-    height: stretch;
     flex: 1 1 100%;
     background-color: var(--color-transparent-black);
     padding: var(--space-3) var(--space-5);
