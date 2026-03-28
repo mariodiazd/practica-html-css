@@ -5,14 +5,16 @@
 
 .container--full {
   padding: var(--space-6);
+  padding-bottom: 0;
 }
 
 @media (min-width: 1024px) {
   .container {
     max-width: calc(var(--xl) - (var(--space-20) * 2));
   }
-  .container--full {
+  .container--full:first-of-type {
     padding: var(--space-20);
+    padding-bottom: 0;
   }
 }
 @media (min-width: 1280px) {
@@ -38,6 +40,36 @@
 
   & .header__logo {
     width: 6rem;
+  }
+}
+
+.main-content,
+.footer--browse {
+  transform: translateY(-60px);
+}
+
+@media (min-width: 640px) {
+  .main-content,
+  .footer--browse {
+    transform: translateY(-110px);
+  }
+}
+@media (min-width: 768px) {
+  .main-content,
+  .footer--browse {
+    transform: translateY(-140px);
+  }
+}
+@media (min-width: 1024px) {
+  .main-content,
+  .footer--browse {
+    transform: translateY(-180px);
+  }
+}
+@media (min-width: 1440px) {
+  .main-content,
+  .footer--browse {
+    transform: translateY(-220px);
   }
 }
 
@@ -70,6 +102,21 @@
 @media (min-width: 1024px) {
   .section {
     padding-inline: 0;
+  }
+}
+
+.section--full {
+  padding-inline: var(--space-8);
+  margin-top: 0;
+}
+@media (min-width: 640px) {
+  .section--full {
+    padding-inline: var(--space-6);
+  }
+}
+@media (min-width: 1024px) {
+  .section--full {
+    padding-inline: var(--space-20);
   }
 }
 
