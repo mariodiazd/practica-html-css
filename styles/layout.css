@@ -136,35 +136,6 @@
   gap: var(--space-4);
 }
 
-.actions--hero {
-  width: 100%;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  max-width: var(--md);
-}
-
-@media (min-width: 768px) {
-  .actions--hero {
-    flex-wrap: nowrap;
-  }
-}
-
-.actions--subscribe {
-  width: 100%;
-  margin-top: var(--space-4);
-  flex-wrap: wrap;
-  max-width: var(--lg);
-}
-
-@media (min-width: 768px) {
-  .actions--subscribe {
-    align-items: center;
-    justify-content: center;
-    flex-wrap: nowrap;
-  }
-}
-
 .card-group {
   display: grid;
   grid-template-columns: 1fr;
