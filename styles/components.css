@@ -44,30 +44,25 @@
   .carousel {
     display: grid;
     grid-auto-flow: column;
-    grid-auto-columns: 7rem;
-    gap: var(--space-5);
     overflow-x: auto;
     scroll-behavior: smooth;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
-    padding: var(--space-4);
-    scroll-padding: var(--space-18);
+
     container-type: inline-size scroll-state;
     inline-size: 100%;
     max-inline-size: 100%;
+
     anchor-name: --carousel;
+    anchor-scope: --carousel;
 
     & .carousel__slide {
-      scroll-snap-align: left;
+      scroll-snap-align: start;
       container-type: scroll-state;
 
       padding: 0;
       display: inline-grid;
       counter-increment: item;
-      transition: scale 0.2s ease-in-out;
-      &:hover {
-        scale: 1.1;
-      }
     }
     & .carousel__card {
       position: relative;
@@ -76,57 +71,22 @@
       place-content: center;
       anchor-name: --carousel-card;
     }
-    & .card__img {
-      border-radius: var(--space-4);
-    }
-
-    & .carousel__count {
-      position: absolute;
-      bottom: 0;
-      left: -0.5rem;
-      position-anchor: --carousel-card;
-      font-size: 4rem;
-      font-weight: var(--font-bold);
-      color: var(--color-dark);
-      -webkit-text-stroke: 0.25rem var(--color-light);
-    }
-
-    & .carousel__count::before {
-      content: attr(data-count);
-      -webkit-text-fill-color: var(--color-dark);
-      -webkit-text-stroke: 0;
-      position: absolute;
-    }
-  }
-  @media (min-width: 1024px) {
-    .carousel {
-      grid-auto-columns: 8.75rem;
-    }
-  }
-  @media (min-width: 1280px) {
-    .carousel {
-      grid-auto-columns: 11.25rem;
-    }
   }
 
   @supports selector(::scroll-button(*)) {
     .carousel {
       scrollbar-width: none;
     }
-    .carousel--scroll-buttons {
+    .carousel__buttons {
       &::scroll-button(*) {
         position: fixed;
+        z-index: 150;
+        content: url(../assets/icons/icon-chevron.svg);
         position-anchor: --carousel;
         position-visibility: always;
-        height: 60%;
-        background-color: var(--color-grey-900);
+        height: 100%;
         border: none;
-        border-radius: var(--radius-md);
-        padding-inline: var(--space-1);
-        color: var(--color-light);
-        content: url(../assets/icons/icon-chevron.svg);
         cursor: pointer;
-        transition: opacity 0.3s;
       }
 
       &::scroll-button(right) {
@@ -141,12 +101,56 @@
       }
 
       &::scroll-button(*):disabled {
-        background-color: var(--color-transparent-black);
         cursor: auto;
+        pointer-events: none;
+      }
+    }
+    .carousel__buttons--square {
+      &::scroll-button(*) {
+        position: fixed;
+        height: 60%;
+        background-color: var(--color-grey-900);
+        border-radius: var(--radius-md);
+        padding-inline: var(--space-1);
+        transition: opacity 0.3s;
+        color: var(--color-light);
+      }
+    }
+    .carousel__buttons--round {
+      &::scroll-button(*) {
+        position: fixed;
+        width: 3rem;
+        height: 3rem;
+        background-color: var(--color-transparent-grey-80);
+        border-radius: var(--radius-full);
+        border: 1px solid var(--color-grey-100);
+        padding-inline: var(--space-1);
+        color: var(--color-light);
+        transition: opacity 0.3s;
         opacity: 0;
+      }
+
+      &::scroll-button(right) {
+        left: calc(anchor(right) - 3.4rem);
+      }
+
+      &::scroll-button(left) {
+        right: calc(anchor(left) - 3.4rem);
+      }
+    }
+
+    .carousel--browse.carousel__buttons--round:hover {
+      &::scroll-button(left):not(:disabled),
+      &::scroll-button(right):not(:disabled) {
+        opacity: 1;
+      }
+      &::scroll-button(left):disabled,
+      &::scroll-button(right):disabled {
+        opacity: 0.5;
       }
     }
   }
+
   @supports not selector(::scroll-button(*)) {
     /* Estilos si no soporta scroll-button */
   }
