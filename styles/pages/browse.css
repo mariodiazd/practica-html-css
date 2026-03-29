@@ -16,6 +16,17 @@
   }
 }
 
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .header--browse {
   --header-bg-start: 0.8;
   --header-bg-end: 0;
@@ -91,6 +102,7 @@
     flex-direction: column;
     gap: var(--space-4);
     max-width: var(--md);
+    animation: fadeInUp 0.7s ease both;
   }
 
   & .hero--browse__title {
@@ -112,6 +124,30 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
+
+    & .btn--play,
+    & .btn--info {
+      position: relative;
+      z-index: 2;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    & .btn--play:hover,
+    & .btn--play:focus-visible {
+      background-color: var(--color-primary);
+      color: var(--color-light);
+      transform: translateY(-1px) scale(1.02);
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.4);
+    }
+
+    & .btn--info:hover,
+    & .btn--info:focus-visible {
+      background-color: var(--color-light);
+      color: var(--color-dark);
+      border: 1px solid var(--color-light);
+      transform: translateY(-1px) scale(1.02);
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.4);
+    }
   }
 }
 
@@ -159,4 +195,38 @@
 }
 
 @supports selector(::scroll-button(*)) {
+}
+
+/* Interacción tarjetas */
+.carousel--browse .carousel__card {
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  animation: fadeInUp 0.5s ease both;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.carousel--browse .carousel__card:hover,
+.carousel--browse .carousel__card:focus-visible {
+  transform: translateY(-8px) scale(1.08);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+
+.carousel--browse .carousel__card .card__img {
+  transition: transform 0.3s ease;
+}
+
+.carousel--browse .carousel__card:hover .card__img,
+.carousel--browse .carousel__card:focus-visible .card__img {
+  transform: scale(1.06);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero--browse__content,
+  .carousel--browse .carousel__card {
+    animation: none;
+    transform: none !important;
+  }
 }

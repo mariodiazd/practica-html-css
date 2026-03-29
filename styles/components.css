@@ -283,17 +283,24 @@
   .btn--play {
     background-color: var(--color-light);
     color: var(--color-dark);
+    transition: background-color 0.2s, color 0.2s, transform 0.15s ease;
 
     &:hover {
-      background-color: var(--color-grey-10);
+      background-color: var(--color-primary);
+      color: var(--color-light);
+      transform: translateY(-1px) scale(1.02);
     }
   }
   .btn--info {
     background-color: var(--color-transparent-grey-80);
     color: var(--color-light);
+    transition: background-color 0.2s, color 0.2s, transform 0.15s ease, border-color 0.2s;
 
     &:hover {
-      background-color: var(--color-transparent-grey-50);
+      background-color: var(--color-light);
+      color: var(--color-dark);
+      border: 1px solid var(--color-light);
+      transform: translateY(-1px) scale(1.02);
     }
   }
 

@@ -249,12 +249,17 @@
   padding: var(--space-4);
   scroll-padding: var(--space-18);
 
-  & .carousel__slide {
-    transition: scale 0.2s ease-in-out;
-    &:hover {
-      scale: 1.1;
-    }
+  & .carousel__card {
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
+
+  & .carousel__card:hover,
+  & .carousel__card:focus-visible {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 0.75rem 1.4rem rgba(0, 0, 0, 0.35);
+  }
+
   & .card__img {
     border-radius: var(--space-4);
   }
